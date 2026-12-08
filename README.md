@@ -40,7 +40,7 @@ even if an alert fails.
 - Telegram Bot API (through the Telegram node)
 
 ## Screenshot
-![Workflow canvas](https://drive.google.com/file/d/1FPJ3KBW0Xz0OMLYEHG74wWWou8gnNGKP/view?usp=drive_link)
+![Workflow canvas] https://drive.google.com/file/d/1FPJ3KBW0Xz0OMLYEHG74wWWou8gnNGKP/view?usp=drive_link
 
 ## Demo video
 [https://drive.google.com/file/d/1-24816PJCPkQ4i3NHsjZPq1aTZAjagm5/view?usp=drive_link]

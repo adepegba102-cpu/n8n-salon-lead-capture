@@ -1,4 +1,4 @@
-Salon Lead Capture and Alert System
+## Salon Lead Capture and Alert System
 
 A demo automation built with n8n that captures salon enquiries, saves every
 one in a Google Sheet, and alerts the owner on Telegram when a big enquiry
